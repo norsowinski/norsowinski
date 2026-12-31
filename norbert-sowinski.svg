@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="43" viewBox="0 0 270 43" role="img" aria-labelledby="name">
+  <title id="name">Norbert Sowinski</title>
+  <style>
+    text {
+      font: 600 32px "Segoe UI", system-ui, sans-serif;
+      fill: #1f2328;
+      --accent: #2f47bf;
+    }
+    @media (prefers-color-scheme: dark) {
+      text {
+        fill: #f0f6fc;
+        --accent: #728aff;
+      }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .initial { animation: pulse 6s ease-in-out infinite; }
+    }
+    @keyframes pulse {
+      0%, 25%, 75%, 100% { fill: inherit; }
+      33.3333%, 66.6667% { fill: var(--accent); }
+    }
+  </style>
+  <text x="0" y="34" textLength="262" lengthAdjust="spacingAndGlyphs"><tspan class="initial">N</tspan>orbert Sowinski</text>
+</svg>
