@@ -1,4 +1,4 @@
-# Norbert Sowinski
+# ![Norbert Sowinski](./norbert-sowinski.svg)
 
 [Website](https://norbertsowinski.com/) · [Selected work](https://norbertsowinski.com/realisations/) · [Contact](mailto:info@norbertsowinski.com)
 
